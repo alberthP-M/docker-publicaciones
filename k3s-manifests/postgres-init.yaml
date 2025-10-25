@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: postgres-init-sql
+  namespace: autoparts-app
+data:
+  init.sql: |
+    SELECT version();
+    SHOW timezone;

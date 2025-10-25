@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: autoparts-app
+  labels:
+    name: autoparts-app
+    app: autoparts-platform
